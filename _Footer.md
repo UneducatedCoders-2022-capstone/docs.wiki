@@ -2,7 +2,7 @@
 
 👋 JS 스터디에 오신 것을 환영합니다!
 
-![l9791158392239.jpg](JS%20%E1%84%89%E1%85%B3%E1%84%90%E1%85%A5%E1%84%83%E1%85%B5%207e545/l9791158392239.jpg)
+![l9791158392239.jpg](http://image.kyobobook.co.kr/images/book/large/239/l9791158392239.jpg)
 
 교재 : [모던 자바스크립트 딥다이브](http://mobile.kyobobook.co.kr/showcase/book/KOR/9791158392239?OV_REFFER=https://www.google.co.kr/)
 
